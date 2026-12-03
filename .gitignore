@@ -1,0 +1,60 @@
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+
+# --- Build output ---
+/bin/
+/build/
+/dist/
+/tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Binary from `go build` in the module root or cmd/
+/url
+/cmd/cmd
+/main
+
+# --- Test & coverage ---
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# --- Go workspace & vendoring ---
+go.work
+go.work.sum
+# Uncomment if you don't commit vendored dependencies
+# vendor/
+
+# --- Hot reload (air) ---
+.air.toml.local
+tmp/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Local databases / data ---
+*.db
+*.sqlite
+*.sqlite3
+pgdata/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
